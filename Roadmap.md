@@ -1,5 +1,6 @@
 #TO DO:
 
+* Remove TGM Updater
 * Integrate Wordpress Widget Boilerplate
 * Something about Ceceppa Multilingua/WPML/Polylang
 * Something for WooCommerce?
