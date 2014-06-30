@@ -1,6 +1,8 @@
 #TO DO:
 
 * Support for custom template system
+* Support for dashboard widget
+* Maybe system for fake page?
 * Something about Ceceppa Multilingua/WPML/Polylang (https://gist.github.com/Mte90/fe687ceed408ab743238 after testing)
 * Something for WooCommerce?
 * Fork Yeoman Wp Plugin Boilerplate Generator for this project
