@@ -22,3 +22,12 @@ NOTE: The boilerplate includes the [Select2](https://github.com/mustardBees/cmb-
 This library have a big and good documentation at the [wiki](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress/wiki).  
 Read the `admin/class-plugin-name-admin.php` for the code used.
 
+## Wordpress Widget Boilerplate - Boilerpalte for create widget (same files organization of this boilerplate)
+[Wordpress Widget Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate) is a boilerplate for create widget easily.  
+Edit the `includes/Widget-Boilerplate` files.
+
+#Custom Metabox and Fields Vs Custom Metabox
+Custom Metabox is a fork of Custom Metabox and Fields.  
+
+* Custom Metabox - grid layout support, select2 integrated, (settings pages in future releases)
+* Custom Metabox and Fields - some extensions, frontend fields, better taxonomy fields, settings pages
