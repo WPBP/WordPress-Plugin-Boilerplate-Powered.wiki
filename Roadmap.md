@@ -2,6 +2,7 @@
 
 * Something for WooCommerce (next version)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
+* Support for jQuery UI Tabs in settings page
 
 #Integrated:
 * Added deploy.sh (https://github.com/ericrallen/wp-base-plugin/blob/master/deploy.sh)
