@@ -17,4 +17,4 @@
 * Added Fake page class
 * Support Ceceppa Multilingua/WPML/Polylang (https://gist.github.com/Mte90/fe687ceed408ab743238 after testing)
 * Support for dashboard widget
-* Fork Yeoman Wp Plugin Boilerplate Generator for this project
+* Integrated DOM-Based Routing from Roots
