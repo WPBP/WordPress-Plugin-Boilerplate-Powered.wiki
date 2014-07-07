@@ -1,7 +1,7 @@
 #TO DO:
 
 * Something for WooCommerce (next version)
-* Better wiki documentation
+* Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
 
 #Integrated:
 * Added deploy.sh (https://github.com/ericrallen/wp-base-plugin/blob/master/deploy.sh)
