@@ -2,12 +2,12 @@
 
 ## CPT_Core - Custom Post Type library
 [CPT_Core](https://github.com/jtsternberg/CPT_Core/blob/master/README.md) is a library for create easily a CPT.  
-This library have two parameter, the first is for the post type definitions and the second is for add the [arguments](http://codex.wordpress.org/Function_Reference/register_post_type) of `register_post_type`.  
+This library have two parameters, the first is for the post type definitions and the second is for add the [arguments](http://codex.wordpress.org/Function_Reference/register_post_type) of `register_post_type`.  
 Read the `public/class-plugin-name.php` for the code used.
 
 ## Taxonomy_Core - Taxonomy library
 [Taxonomy_Core](https://github.com/jtsternberg/Taxonomy_Core) is a library for create easily a taxonomy.  
-This library have three parameter, the first is for the taxonomy definitions, the second is for the [arguments](http://codex.wordpress.org/Function_Reference/register_taxonomy) of `register_taxonomy` and the last is for the post types.
+This library have three parameters, the first is for the taxonomy definitions, the second is for the [arguments](http://codex.wordpress.org/Function_Reference/register_taxonomy) of `register_taxonomy` and the last is for the post types.
 Read the `public/class-plugin-name.php` for the code used.
 
 ## Custom Metabox and Fields for Wordpress - Metaboxes, custom fields and setting page library
@@ -22,7 +22,7 @@ NOTE: The boilerplate includes the [Select2](https://github.com/mustardBees/cmb-
 This library have a big and good documentation at the [wiki](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress/wiki).  
 Read the `admin/class-plugin-name-admin.php` for the code used.
 
-## Wordpress Widget Boilerplate - Boilerpalte for create widget (same files organization of this boilerplate)
+## Wordpress Widget Boilerplate - Boilerplate for widget (same files organization of this boilerplate)
 [Wordpress Widget Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate) is a boilerplate for create widget easily.  
 Edit the `includes/Widget-Boilerplate` files.
 
