@@ -7,6 +7,7 @@
 * Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
 * Override template system like http://wordpress.stackexchange.com/questions/96660/custom-post-type-plugin-where-do-i-put-the-template
 * Debug system
+* Wiki about original boilerplate content and organization
 
 #Integrated:
 * Added deploy.sh (https://github.com/ericrallen/wp-base-plugin/blob/master/deploy.sh)
