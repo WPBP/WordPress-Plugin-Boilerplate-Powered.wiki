@@ -2,6 +2,7 @@
 
 * Something for WooCommerce (next version)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
+* Import/export of settings https://github.com/pippinsplugins/Settings-Import-and-Export-Example-Plugin/blob/master/settings-import-export-example.php
 * Debug system
 * Wiki about original boilerplate content and organization
 
