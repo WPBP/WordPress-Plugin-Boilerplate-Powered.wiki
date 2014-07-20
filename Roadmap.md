@@ -2,9 +2,6 @@
 
 * Something for WooCommerce (next version)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
-* Support for jQuery UI Tabs in settings page
-* CMB multisupport on settings page
-* Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
 * Override template system like http://wordpress.stackexchange.com/questions/96660/custom-post-type-plugin-where-do-i-put-the-template
 * Debug system
 * Wiki about original boilerplate content and organization
@@ -24,3 +21,6 @@
 * Support Ceceppa Multilingua/WPML/Polylang (https://gist.github.com/Mte90/fe687ceed408ab743238 after testing)
 * Support for dashboard widget
 * Integrated DOM-Based Routing from Roots
+* Support for jQuery UI Tabs in settings page
+* CMB multisupport on settings page
+* Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
