@@ -2,7 +2,6 @@
 
 * Something for WooCommerce (next version)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
-* Debug system
 * Wiki about original boilerplate content and organization
 
 #Integrated:
@@ -27,3 +26,6 @@
 * CMB multisupport on settings page
 * Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
 * Override template system like http://wordpress.stackexchange.com/questions/96660/custom-post-type-plugin-where-do-i-put-the-template
+* Integrated import/export settings system
+* Integrated debug system
+* Added capabilities creator function
