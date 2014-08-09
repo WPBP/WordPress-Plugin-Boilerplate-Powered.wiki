@@ -22,7 +22,7 @@ Used in `plugin-name.php`.
 
 # debug.php
 
-Simple library with logging in Debug Bar plugin.
+Simple library with logging in Debug Bar plugin.  
 Used in `admin/class-plugin-name-admin.php`.
 
 # public.js
