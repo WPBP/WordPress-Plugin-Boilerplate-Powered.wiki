@@ -24,3 +24,7 @@ Used in `plugin-name.php`.
 
 Simple library with logging in Debug Bar plugin.
 Used in `admin/class-plugin-name-admin.php`.
+
+# public.js
+
+Contain DOM-Based Routing of Roots Template.
