@@ -1,10 +1,22 @@
 #TO DO:
 
-* Something for WooCommerce (next version)
+* https://github.com/dsawardekar/wp-requirements
+* Something for WooCommerce (maybe)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
 * Wiki about original boilerplate content and organization
 
 #Integrated:
+
+##1.0.1
+* Integrated DOM-Based Routing from Roots
+* Support for jQuery UI Tabs in settings page
+* CMB multisupport on settings page
+* Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
+* Override template system like http://wordpress.stackexchange.com/questions/96660/custom-post-type-plugin-where-do-i-put-the-template
+* Integrated import/export settings system
+* Integrated debug system
+* Added capabilities creator function
+
 ##1.0.0
 * Added deploy.sh (https://github.com/ericrallen/wp-base-plugin/blob/master/deploy.sh)
 * Added Shortcode base code
@@ -19,13 +31,3 @@
 * Added Fake page class
 * Support Ceceppa Multilingua/WPML/Polylang (https://gist.github.com/Mte90/fe687ceed408ab743238 after testing)
 * Support for dashboard widget
-
-##1.0.1
-* Integrated DOM-Based Routing from Roots
-* Support for jQuery UI Tabs in settings page
-* CMB multisupport on settings page
-* Bubble notification on cpt http://wordpress.stackexchange.com/a/95058/42935
-* Override template system like http://wordpress.stackexchange.com/questions/96660/custom-post-type-plugin-where-do-i-put-the-template
-* Integrated import/export settings system
-* Integrated debug system
-* Added capabilities creator function
