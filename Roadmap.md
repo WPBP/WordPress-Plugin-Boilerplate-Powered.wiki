@@ -1,5 +1,6 @@
 #TO DO:
 
+* https://github.com/voceconnect/wp-contextual-help
 * https://github.com/dsawardekar/wp-requirements
 * Something for WooCommerce (maybe)
 * Integrate this https://github.com/markjaquith/WP-TLC-Transients with fixes?
