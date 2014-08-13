@@ -2,7 +2,7 @@
 
 This file contain 4 functions for create a wrapper of WPML/Ceceppa Multilingua/Polylang of the most used functions of this multilanguages plugin.
 
-# Works
+# how works
 
 * get_language() return the locale
 * register_string() register a string for translate in the backend of the plugin
