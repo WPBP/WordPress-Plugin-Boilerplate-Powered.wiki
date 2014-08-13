@@ -3,6 +3,6 @@ This Boilerplate is Powered because contain many library and some snippet for cr
 * [Library integrated](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Libraries-integrated)
 * [Plugin File Structure](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Plugin-FIle-Structure)
 * [Generator](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Yeoman-Generator)
-* [Wrokflow](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Workflow)
+* [Workflow](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Workflow)
 
 Read the [Roadmap](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Roadmap)
