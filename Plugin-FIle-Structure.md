@@ -36,7 +36,7 @@ The index.php are not included in the list.
     * js
       * public.js (include DOM-based Routing library)
   * includes
-    * requirements.php 
+    * [requirements.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/requirements.php)
   * views
     * public.php
   * class-plugn-name.php
