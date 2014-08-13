@@ -1,0 +1,22 @@
+This is the complete boilerplate organization that the generator clean for a custom use.  
+The index.php are not included in the list.
+
+* admin (contain the file loaded in the backend)
+  * assets
+    * css
+      * admin.css (include the code for the Plugin Settings tabs and At Glance Dashboard Widget)
+    * js
+      * admin.js (include the Settings tabs code)
+  * includes
+    * [CMB](https://github.com/humanmade/Custom-Meta-Boxes)
+    * [CMBF](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress)
+    * [Select2](https://github.com/mustardBees/cmb-field-select2)
+    * [WP Contextual Help](https://github.com/voceconnect/wp-contextual-help)
+    * debug.php
+  * views
+    * admin.php (the plugin settings page view with the fields, import/export of settings)
+* assets
+  * banners and screenshot used by Wordpress Plugin Repo
+* help-docs
+  * demo-example.html (loaded in the help section in the cpt demo editing)
+  * pn_settings.html (loaded in the help section on the settings plugin page)
