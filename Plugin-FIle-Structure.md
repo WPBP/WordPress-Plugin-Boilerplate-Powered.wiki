@@ -12,7 +12,7 @@ The index.php are not included in the list.
     * [CMBF](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress)
     * [Select2](https://github.com/mustardBees/cmb-field-select2)
     * [WP Contextual Help](https://github.com/voceconnect/wp-contextual-help)
-    * debug.php
+    * [debug.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/debug.php)
   * views
     * admin.php (the plugin settings page view with the fields, import/export of settings)
   * class-plugin-name-admin.php
@@ -25,9 +25,9 @@ The index.php are not included in the list.
   * [CPT_Core](https://github.com/jtsternberg/CPT_Core)
   * [Taxonomy_Core](https://github.com/jtsternberg/Taxonomy_Core)
   * [Widget-Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate)
-  * fake-page.php
-  * language.php
-  * template.php
+  * [fake-page.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/fake-page.php)
+  * [language.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/language.php)
+  * [template.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/template.php)
 * languages
 * public
   * assets
