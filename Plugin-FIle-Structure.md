@@ -15,8 +15,32 @@ The index.php are not included in the list.
     * debug.php
   * views
     * admin.php (the plugin settings page view with the fields, import/export of settings)
+  * class-plugin-name-admin.php
 * assets
   * banners and screenshot used by Wordpress Plugin Repo
 * help-docs
   * demo-example.html (loaded in the help section in the cpt demo editing)
   * pn_settings.html (loaded in the help section on the settings plugin page)
+* includes
+  * [CPT_Core](https://github.com/jtsternberg/CPT_Core)
+  * [Taxonomy_Core](https://github.com/jtsternberg/Taxonomy_Core)
+  * [Widget-Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate)
+  * fake-page.php
+  * language.php
+  * template.php
+* languages
+* public
+  * assets
+    * css
+      * public.css (loaded in the frontend)
+    * js
+      * public.js (include DOM-based Routing library)
+  * includes
+    * requirements.php 
+  * views
+    * public.php
+  * class-plugn-name.php
+* templates
+  * content-demo.php
+* plugin-name.php
+* uninstall.php
