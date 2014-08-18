@@ -1,5 +1,10 @@
 This is the complete boilerplate organization that the generator clean for a custom use.  
 The index.php are not included in the list.
+NB: Note that if you include your own classes, or third-party libraries, there are three locations in which said files may go:
+
+1. `plugin-name/includes` is where shared functionality should be placed between `public` and `admin`
+2. `plugin-name/admin/includes` is where dashboard-specific classes and dependencies should be placed
+3. `plugin-name/public/includes` is where public-specific classes and dependencies should be placed
 
 * admin (contain the file loaded in the backend)
   * assets
@@ -44,3 +49,24 @@ The index.php are not included in the list.
   * content-demo.php
 * plugin-name.php
 * uninstall.php
+
+###Assets
+
+The assets directory provides two files that are used to represent plugin header images.
+
+When committing your work to the WordPress Plugin Repository, these files should reside in their own `assets` directory, not in the root of the plugin. The initial repository will contain three directories:
+
+1. `branches`
+2. `tags`
+3. `trunk`
+
+You'll need to add an `assets` directory into the root of the repository. So the final directory structure should include *four* directories:
+
+1. `assets`
+2. `branches`
+3. `tags`
+4. `trunk`
+
+Next, copy the contents of the `assets` directory that are bundled with the Boilerplate into the root of the repository. This is how the WordPress Plugin Repository will retrieve the plugin header image.
+
+Of course, you'll want to customize the header images from the place holders that are provided with the Boilerplate.
