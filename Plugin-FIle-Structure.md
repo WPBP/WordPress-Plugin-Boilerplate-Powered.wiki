@@ -17,6 +17,7 @@ NB: Note that if you include your own classes, or third-party libraries, there a
     * [CMBF](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress)
     * [Select2](https://github.com/mustardBees/cmb-field-select2)
     * [WP Contextual Help](https://github.com/voceconnect/wp-contextual-help)
+    * [Wp Admin Notice](https://github.com/nathanielks/wordpress-admin-notice)
     * [debug.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/debug.php)
   * views
     * admin.php (the plugin settings page view with the fields, import/export of settings)
