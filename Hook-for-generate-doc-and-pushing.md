@@ -1,4 +1,4 @@
-post-receive hook
+pre-push hook
 
 ```
 #!/bin/bash
