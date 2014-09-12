@@ -18,6 +18,8 @@ then
 	git push origin gh-pages > /dev/null
 	echo "Pushed new documentation"
 	git checkout master
+	git submodule update --recursive
+	git submodule foreach git pull origin master
 fi
 exit
 ```
