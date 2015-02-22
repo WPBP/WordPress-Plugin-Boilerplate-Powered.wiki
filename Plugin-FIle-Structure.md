@@ -12,6 +12,8 @@ NB: Note that if you include your own classes, or third-party libraries, there a
       * admin.css (include the code for the Plugin Settings tabs and At Glance Dashboard Widget)
     * js
       * admin.js (include the Settings tabs code)
+    * sass
+      * admin.sass (include the code for the Plugin Settings tabs and At Glance Dashboard Widget)
   * includes
     * [CMB2](https://github.com/WebDevStudios/CMB2)
     * [WP Contextual Help](https://github.com/voceconnect/wp-contextual-help)
@@ -40,6 +42,8 @@ NB: Note that if you include your own classes, or third-party libraries, there a
       * public.css (loaded in the frontend)
     * js
       * public.js (include DOM-based Routing library)
+    * sass
+      * public.sass (loaded in the frontend)
   * includes
     * [requirements.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/requirements.php)
   * views
