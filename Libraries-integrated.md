@@ -10,24 +10,19 @@ Read the `public/class-plugin-name.php` for the code used.
 This library have three parameters, the first is for the taxonomy definitions, the second is for the [arguments](http://codex.wordpress.org/Function_Reference/register_taxonomy) of `register_taxonomy` and the last is for the post types.
 Read the `public/class-plugin-name.php` for the code used.
 
-## Custom Metabox and Fields for Wordpress - Metaboxes, custom fields and setting page library
-[Custom Metabox and Fields for Wordpress](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress) is a library for create easily custom fields and metabox (and also settings pages).  
-This library have a big and good documentation at the [wiki](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress/wiki).  
-Read the `admin/class-plugin-name-admin.php` and `admin/views/admin.php` for the code used.
-
-NOTE: The boilerplate includes the [Select2](https://github.com/mustardBees/cmb-field-select2) type field.
-
-## Custom Metabox - Metaboxes and custom fields
-[Custom Meta box](https://github.com/humanmade/Custom-Meta-Boxes) is a library for create easily custom fields and metabox.  
-This library have a big and good documentation at the [wiki](https://github.com/WebDevStudios/Custom-Metaboxes-and-Fields-for-WordPress/wiki).  
-Read the `admin/class-plugin-name-admin.php` for the code used.
-
 ## Wordpress Widget Boilerplate - Boilerplate for widget (same files organization of this boilerplate)
 [Wordpress Widget Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate) is a boilerplate for create widget easily.  
 Edit the `includes/Widget-Boilerplate` files.
 
-#Custom Metabox and Fields Vs Custom Metabox
-Custom Metabox is a fork of Custom Metabox and Fields.  
+## Custom Metabox and Fields 2 
+[CMB2](https://github.com/WebDevStudios/CMB2) is a metabox, custom fields, and forms library for WordPress that will blow your mind.  
+Included also [ShortCode Button](https://github.com/jtsternberg/Shortcode_Button)
 
-* Custom Metabox - grid layout support, select2 integrated, (settings pages in future releases)
-* Custom Metabox and Fields - some extensions, frontend fields, better taxonomy fields, settings pages
+## WP Admin Notice
+[WP Admin Notice](https://github.com/nathanielks/wordpress-admin-notice) Ultra light class for create Notice in the backend.
+
+## WP Contextual Help
+[WP Contextual Help](https://github.com/voceconnect/wp-contextual-help) allows a developer to easily extend the contextual help dropdown content area in WordPress.
+
+## PointerPlus
+[PointerPlus](https://github.com/Mte90/pointerplus) is a simple library for a fast creation of WP Pointer.
