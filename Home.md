@@ -5,4 +5,4 @@ This Boilerplate is Powered because contain many library and some snippet for cr
 * [Generator](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Yeoman-Generator)
 * [Workflow](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Workflow)
 
-Read the [Roadmap](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Roadmap)
+Check the issues for the [Roadmap](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/issues)
