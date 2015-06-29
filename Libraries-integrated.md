@@ -26,3 +26,6 @@ Included also [ShortCode Button](https://github.com/jtsternberg/Shortcode_Button
 
 ## PointerPlus
 [PointerPlus](https://github.com/Mte90/pointerplus) is a simple library for a fast creation of WP Pointer.
+
+## CPT_Columns
+CPT_Columns is a simple library for reorder, change the content ecc of the columns in the CPT view in the backend.
