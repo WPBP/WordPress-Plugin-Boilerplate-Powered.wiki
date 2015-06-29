@@ -16,9 +16,11 @@ NB: Note that if you include your own classes, or third-party libraries, there a
       * admin.sass (include the code for the Plugin Settings tabs and At Glance Dashboard Widget)
   * includes
     * [CMB2](https://github.com/WebDevStudios/CMB2)
+    * [CMB2-ShortCode](https://github.com/WebDevStudios/CMB2-Shortcode)
     * [WP Contextual Help](https://github.com/voceconnect/wp-contextual-help)
     * [Wp Admin Notice](https://github.com/nathanielks/wordpress-admin-notice)
     * [PointerPlus](https://github.com/Mte90/pointerplus)
+    * [CPT_Columns](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/blob/master/plugin-name-admin-includes-CPT_Columns.php)
     * [debug.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/debug.php)
   * views
     * admin.php (the plugin settings page view with the fields, import/export of settings)
@@ -31,10 +33,11 @@ NB: Note that if you include your own classes, or third-party libraries, there a
 * includes
   * [CPT_Core](https://github.com/jtsternberg/CPT_Core)
   * [Taxonomy_Core](https://github.com/jtsternberg/Taxonomy_Core)
-  * [Widget-Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate)
+  * [Widgets-Helper](https://github.com/jabga/WordPress-Widgets-Helper-Class)
   * [fake-page.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/fake-page.php)
   * [language.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/language.php)
   * [template.php](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/template.php)
+  * widgets - folder with example for use the Widgets-Helper class
 * languages
 * public
   * assets
