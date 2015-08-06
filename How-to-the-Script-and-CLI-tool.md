@@ -1,13 +1,11 @@
-#Shell Script & Tools
-
-##Included
+#Included
 
 * wp-boilerplate-version.sh (check below)
 * phpcompatinfo.json for [PHP Compat Info](https://github.com/llaville/php-compat-info)
 * .php_cs for [PHP-CS-Fixer](https://github.com/fabpot/PHP-CS-Fixer)
 * apigen.sh script for generate a docs folder with the documentation
 
-###wp-boilerplate-version
+##wp-boilerplate-version
 
 USE:
 
@@ -21,7 +19,7 @@ Download the script, move in /usr/local/bin and set the permission
 wget -O /usr/local/bin/wp-boilerplate-version https://raw.githubusercontent.com/Mte90/WordPress-Plugin-Boilerplate-Powered/master/wp-boilerplate-version.sh | chmod +x /usr/local/bin/wp-boilerplate-version
 ```
 
-###phpcompatinfo
+##phpcompatinfo
 
 ```
 phpcompatinfo analyser:run . --php=">= 5.2"
@@ -30,7 +28,19 @@ phpcompatinfo analyser:run . --php=">= 5.2"
 Check if the plugin can work on PHP 5.2 (minimum requirement for WordPress).  
 There may be a false positive for ```JSON_PRETTY_PRINT``` but in the code there is a version check for this.
 
-###Suggestion
+##Localization Tools
+
+The WordPress Plugin Boilerplate uses a variable to store the text domain used when internationalizing strings throughout the Boilerplate. To take advantage of this method,
+there are tools that are recommended for providing correct, translatable files:
+
+* [Poedit](http://www.poedit.net/)
+* [makepot](http://i18n.svn.wordpress.org/tools/trunk/)
+* [i18n](https://github.com/grappler/i18n)
+* [grunt-wp-i18n](https://github.com/blazersix/grunt-wp-i18n)
+
+Any of the above tools should provide you with the proper tooling to localize the plugin.
+
+##External resources
 
 On [https://github.com/sudar/wp-plugin-in-github](https://github.com/sudar/wp-plugin-in-github) there is many useful snippet for the deploy.  
 
