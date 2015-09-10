@@ -3,8 +3,12 @@ In this page you can find resources that are much focused, docs and other about 
 * Make Wordpress Core Handbook http://make.wordpress.org/core/handbook/
 * Plugin Developer Handbook http://make.wordpress.org/docs/plugin-developer-handbook/
 * Theme Developer Handbook https://make.wordpress.org/docs/theme-developer-handbook/
-* JS library for uploads file with Media Picker: https://github.com/Apiki/wp-upload-file
 * Useful snippet for wordpress development: https://github.com/richjenks/wp-utils
 * WP Combine Queries - PHP 5.4+: https://github.com/birgire/wp-combine-queries
 * WP_List_Table Example: http://www.sitepoint.com/using-wp_list_table-to-create-wordpress-admin-tables/
 * WP Code Generator http://generatewp.com/
+
+#Libraries Suggestion
+
+* https://github.com/bradvin/dashicons-picker
+* https://github.com/Apiki/wp-upload-file
