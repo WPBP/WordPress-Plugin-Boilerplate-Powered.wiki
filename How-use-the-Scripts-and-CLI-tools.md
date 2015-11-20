@@ -1,7 +1,7 @@
 #Included
 
 * wp-boilerplate-version.sh (check below)
-* phpcompatinfo.json for [PHP Compat Info](https://github.com/llaville/php-compat-info)
+* .compatinfomin.php for [PHP Compat Info](https://github.com/llaville/php-compat-info) scroll the page
 * .php_cs for [PHP-CS-Fixer](https://github.com/fabpot/PHP-CS-Fixer)
 * apigen.sh script for generate a docs folder with the documentation
 
@@ -22,7 +22,7 @@ wget -O /usr/local/bin/wp-boilerplate-version https://raw.githubusercontent.com/
 ##phpcompatinfo
 
 ```
-phpcompatinfo analyser:run . --php=">= 5.2"
+phpcompatinfo analyser:run --filter=.compatinfomin.php ./
 ```
 
 Check if the plugin can work on PHP 5.2 (minimum requirement for WordPress).  
