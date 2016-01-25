@@ -10,13 +10,12 @@ Read the `public/class-plugin-name.php` for the code used.
 This library have three parameters, the first is for the taxonomy definitions, the second is for the [arguments](http://codex.wordpress.org/Function_Reference/register_taxonomy) of `register_taxonomy` and the last is for the post types.
 Read the `public/class-plugin-name.php` for the code used.
 
-## Wordpress Widget Boilerplate - Boilerplate for widget (same files organization of this boilerplate)
-[Wordpress Widget Boilerplate](https://github.com/Mte90/WordPress-Widget-Boilerplate) is a boilerplate for create widget easily.  
-Edit the `includes/Widget-Boilerplate` files.
+## WordPress Widgets Helper Class 
+[WordPress Widgets Helper Class](https://github.com/sksmatt/WordPress-Widgets-Helper-Class) is a class for create a config page for widget easily.
 
 ## Custom Metabox and Fields 2 
 [CMB2](https://github.com/WebDevStudios/CMB2) is a metabox, custom fields, and forms library for WordPress that will blow your mind.  
-Included also [ShortCode Button](https://github.com/jtsternberg/Shortcode_Button)
+Included also CMB2-Google-Maps](https://github.com/mustardBees/cmb_field_map) and [CMB2-Grid](https://github.com/origgami/CMB2-grid).
 
 ## WP Admin Notice
 [WP Admin Notice](https://github.com/nathanielks/wordpress-admin-notice) Ultra light class for create Notice in the backend.
@@ -26,6 +25,15 @@ Included also [ShortCode Button](https://github.com/jtsternberg/Shortcode_Button
 
 ## PointerPlus
 [PointerPlus](https://github.com/Mte90/pointerplus) is a simple library for a fast creation of WP Pointer.
+
+## CronPlus
+[CronPlus](https://github.com/Mte90/CronPlus) is a simple library for a fast creation of WP Cron.
+
+## WP Background Processing
+[WP Background Processing](https://github.com/A5hleyRich/wp-background-processing) a simple way to create background or async process in WP.
+
+##Freemius SDK
+[Freemius SDK](https://github.com/Freemius/wordpress-sdk) is a framework for a service to add freemium feature on your plugin.
 
 ## CPT_Columns
 CPT_Columns is a simple library for reorder, change the content ecc of the columns in the CPT view in the backend.
