@@ -10,7 +10,7 @@ then
     GIT_WORK_TREE=/var/www/VVV/www/boilerplate/htdocs/wp-content/plugins/WordPress-Plugin-Boilerplate-Powered git checkout -f gh-pages
 
     echo "Generating new documentation"
-    git rm -r ./docs
+    git rm -r ./docs > /dev/null
     git checkout master -- plugin-name/ > /dev/null | /var/www/VVV/www/boilerplate/htdocs/wp-content/plugins/WordPress-Plugin-Boilerplate-Powered/apigen.sh > /dev/null 
     echo "Add to the repo"
     git rm -r -f plugin-name/ > /dev/null
