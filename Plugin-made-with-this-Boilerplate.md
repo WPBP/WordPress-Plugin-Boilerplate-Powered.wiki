@@ -9,7 +9,7 @@
 * [Hook Flowchart](https://wordpress.org/plugins/hook-flowchart/) by Codeat
 * [WP Maps](https://wordpress.org/plugins/wp-maps/) by Mimo
 * [Glossary](https://wordpress.org/plugins/glossary-by-codeat/) by Codeat
-* [PinIt](https://wordpress.org/plugins/pinterest-pin-it-button/) By Deshack and iGenius
+* [PinIt](https://wordpress.org/plugins/pinit/) By Deshack and iGenius
 
 #Premium
 
