@@ -19,15 +19,6 @@ Download the script, move in /usr/local/bin and set the permission
 wget -O /usr/local/bin/wp-boilerplate-version https://raw.githubusercontent.com/Mte90/WordPress-Plugin-Boilerplate-Powered/master/wp-boilerplate-version.sh | chmod +x /usr/local/bin/wp-boilerplate-version
 ```
 
-##phpcompatinfo
-
-```
-phpcompatinfo analyser:run --filter=.compatinfomin.php ./
-```
-
-Check if the plugin can work on PHP 5.2 (minimum requirement for WordPress).  
-There may be a false positive for ```JSON_PRETTY_PRINT``` but in the code there is a version check for this.
-
 ##Localization Tools
 
 The WordPress Plugin Boilerplate uses a variable to store the text domain used when internationalizing strings throughout the Boilerplate. To take advantage of this method,
