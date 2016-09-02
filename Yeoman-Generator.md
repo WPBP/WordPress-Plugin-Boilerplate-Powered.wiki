@@ -1,3 +1,6 @@
+# Obsolete
+Now there is a new generator! Check on the readme!
+
 This boilerplate is very powerful because exist a [Yeoman Generator](https://github.com/Mte90/generator-wp-plugin-boilerplate-powered)!!  
 
 ##How use it?
