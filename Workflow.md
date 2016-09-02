@@ -1,5 +1,4 @@
-* Install the [generator](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Yeoman-Generator)
+* Install the [generator](https://github.com/WPBP/generator)
 * Execute the generator
-* Insert the data of the plugin
 * Choose the features that you need
 * Develop your fantastic plugin!
