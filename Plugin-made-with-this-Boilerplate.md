@@ -10,6 +10,7 @@
 * [WP Maps](https://wordpress.org/plugins/wp-maps/) by Mimo
 * [Glossary](https://wordpress.org/plugins/glossary-by-codeat/) by Codeat
 * [PinIt](https://wordpress.org/plugins/pinit/) By deshack and iGenius
+* [Woocommerce Fiscalità Italiana](https://wordpress.org/plugins/woo-fiscalita-italiana/) by Mte90
 
 #Premium
 
