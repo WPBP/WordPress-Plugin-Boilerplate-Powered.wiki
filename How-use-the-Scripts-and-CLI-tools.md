@@ -1,8 +1,6 @@
 #Included
 
 * wp-boilerplate-version.sh (check below)
-* .compatinfomin.php for [PHP Compat Info](https://github.com/llaville/php-compat-info) scroll the page
-* .php_cs for [PHP-CS-Fixer](https://github.com/fabpot/PHP-CS-Fixer)
 * apigen.sh script for generate a docs folder with the documentation
 
 ##wp-boilerplate-version
