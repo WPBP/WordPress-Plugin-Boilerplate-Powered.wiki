@@ -1,5 +1,3 @@
-#Free
-
 * [Find Function](https://wordpress.org/plugins/find-function/) by Mte90
 * [Buddypress Profile Tabs](https://wordpress.org/plugins/buddypress-profile-tabs/) by Jacob Schweitzer 
 * [Customize WP-Login](https://wordpress.org/plugins/customize-wp-login/) by Alberto Cocchiara
@@ -11,9 +9,5 @@
 * [Glossary](https://wordpress.org/plugins/glossary-by-codeat/) by Codeat
 * [PinIt](https://wordpress.org/plugins/pinit/) By deshack and iGenius
 * [Woocommerce Fiscalità Italiana](https://wordpress.org/plugins/woo-fiscalita-italiana/) by Mte90
-
-#Premium
-
-* Video AD by Codeat
-* Track Changes by Codeat
-* [WP Trainer](http://wptrainer.it) by Mte90
+* [WooCommerce Taxonomy Report](https://wordpress.org/plugins/woo-taxonomy-report/) by Mte90
+* [Commons Booking](https://github.com/wielebenwir/commons-booking/) by wielebenwir
