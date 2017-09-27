@@ -15,3 +15,4 @@ In this page you can find resources that are much focused, docs and other about 
 
 * https://github.com/bradvin/dashicons-picker
 * https://github.com/Apiki/wp-upload-file
+* https://github.com/reaktivstudios/locomotive
