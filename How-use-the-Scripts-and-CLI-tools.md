@@ -1,9 +1,9 @@
-#Included
+# Included
 
 * wp-boilerplate-version.sh (check below)
 * apigen.sh script for generate a docs folder with the documentation
 
-##wp-boilerplate-version
+## wp-boilerplate-version
 
 USE:
 
@@ -17,7 +17,7 @@ Download the script, move in /usr/local/bin and set the permission
 wget -O /usr/local/bin/wp-boilerplate-version https://raw.githubusercontent.com/Mte90/WordPress-Plugin-Boilerplate-Powered/master/wp-boilerplate-version.sh | chmod +x /usr/local/bin/wp-boilerplate-version
 ```
 
-##Localization Tools
+## Localization Tools
 
 The WordPress Plugin Boilerplate uses a variable to store the text domain used when internationalizing strings throughout the Boilerplate. To take advantage of this method,
 there are tools that are recommended for providing correct, translatable files:
@@ -29,7 +29,7 @@ there are tools that are recommended for providing correct, translatable files:
 
 Any of the above tools should provide you with the proper tooling to localize the plugin.
 
-##External resources
+## External resources
 
 On [https://github.com/sudar/wp-plugin-in-github](https://github.com/sudar/wp-plugin-in-github) there is many useful snippet for the deploy.  
 
