@@ -11,7 +11,7 @@ In this page you can find resources that are much focused, docs and other about 
 * WDS Log Post https://github.com/WebDevStudios/WDS-Log-Post
 * Async-Transients https://github.com/10up/Async-Transients
 
-#Libraries Suggestion
+# Libraries Suggestion
 
 * https://github.com/bradvin/dashicons-picker
 * https://github.com/Apiki/wp-upload-file
