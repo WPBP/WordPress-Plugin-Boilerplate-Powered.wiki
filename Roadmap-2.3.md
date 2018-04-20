@@ -12,4 +12,4 @@ The plan is to update more the code and be more modern but as always similar to 
 * Improve prefix on filenames
 * Include class by composer and not referencing manually
 * Create uninstall file
-* create a library for this https://github.com/DevinVinson/WordPress-Plugin-Boilerplate/blob/master/plugin-name/includes/class-plugin-name-loader.php with hooks
+* create a library for this https://github.com/DevinVinson/WordPress-Plugin-Boilerplate/blob/master/plugin-name/includes/class-plugin-name-loader.php with hooks and https://github.com/DevinVinson/WordPress-Plugin-Boilerplate/pull/337/files
