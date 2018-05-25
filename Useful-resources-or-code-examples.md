@@ -9,10 +9,9 @@ In this page you can find resources that are much focused, docs and other about 
 * WP Code Generator http://generatewp.com/
 * WP Media JavaScript Guide https://github.com/ericandrewlewis/wp-media-javascript-guide
 * WDS Log Post https://github.com/WebDevStudios/WDS-Log-Post
-* Async-Transients https://github.com/10up/Async-Transients
 
 # Libraries Suggestion
 
-* https://github.com/bradvin/dashicons-picker
-* https://github.com/Apiki/wp-upload-file
-* https://github.com/reaktivstudios/locomotive
+* Picker dashicon https://github.com/bradvin/dashicons-picker
+* Batch Process https://github.com/reaktivstudios/locomotive
+* Async-Transients https://github.com/10up/Async-Transients
