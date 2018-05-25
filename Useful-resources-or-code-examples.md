@@ -9,6 +9,8 @@ In this page you can find resources that are much focused, docs and other about 
 * WP Code Generator http://generatewp.com/
 * WP Media JavaScript Guide https://github.com/ericandrewlewis/wp-media-javascript-guide
 * WDS Log Post https://github.com/WebDevStudios/WDS-Log-Post
+* An ORM for custom table for WordPress https://wordpress.org/plugins/ninjadb/
+* WP Query Console https://wordpress.org/plugins/wp-query-console/
 
 # Libraries Suggestion
 
