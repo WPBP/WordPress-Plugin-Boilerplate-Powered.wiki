@@ -1,3 +1,6 @@
 * Picker dashicon https://github.com/bradvin/dashicons-picker
 * Batch Process https://github.com/reaktivstudios/locomotive
 * Async-Transients https://github.com/10up/Async-Transients
+* WP Combine Queries https://github.com/birgire/wp-combine-queries
+* WDS Log Post https://github.com/WebDevStudios/WDS-Log-Post
+* WP Queue https://github.com/A5hleyRich/wp-queue
