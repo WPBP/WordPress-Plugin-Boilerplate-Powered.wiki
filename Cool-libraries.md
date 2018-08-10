@@ -7,3 +7,4 @@
 * One time callbacks https://github.com/stevegrunwell/one-time-callbacks
 * CPTArchives https://github.com/inpsyde/CptArchives
 * Objects Hook remover https://github.com/inpsyde/objects-hooks-remover
+* More menu fields https://github.com/inpsyde/more-menu-fields
