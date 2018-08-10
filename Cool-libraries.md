@@ -8,3 +8,4 @@
 * CPTArchives https://github.com/inpsyde/CptArchives
 * Objects Hook remover https://github.com/inpsyde/objects-hooks-remover
 * More menu fields https://github.com/inpsyde/more-menu-fields
+* Plugin Update Checker https://github.com/YahnisElsts/plugin-update-checker
