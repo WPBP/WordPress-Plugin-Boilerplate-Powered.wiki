@@ -5,3 +5,4 @@
 * WDS Log Post https://github.com/WebDevStudios/WDS-Log-Post
 * WP Queue https://github.com/A5hleyRich/wp-queue
 * One time callbacks https://github.com/stevegrunwell/one-time-callbacks
+* CPTArchives https://github.com/inpsyde/CptArchives
