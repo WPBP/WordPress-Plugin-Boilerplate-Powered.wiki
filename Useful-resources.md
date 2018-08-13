@@ -8,3 +8,4 @@ In this page you can find resources that are much focused, docs and other about 
 * WP Media JavaScript Guide https://github.com/ericandrewlewis/wp-media-javascript-guide
 * An ORM for custom table for WordPress https://wordpress.org/plugins/ninjadb/
 * WP Query Console https://wordpress.org/plugins/wp-query-console/
+* Uncommon (Ab)Uses of Composer https://schlessera.github.io/wcldn-2018/
