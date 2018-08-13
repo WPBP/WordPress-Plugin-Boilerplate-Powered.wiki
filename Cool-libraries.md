@@ -9,3 +9,4 @@
 * Objects Hook remover https://github.com/inpsyde/objects-hooks-remover
 * More menu fields https://github.com/inpsyde/more-menu-fields
 * Plugin Update Checker https://github.com/YahnisElsts/plugin-update-checker
+* Composes all dependencies as a package https://github.com/coenjacobs/mozart
