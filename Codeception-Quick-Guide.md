@@ -15,3 +15,7 @@ There is an extension that do automatically for you, [check it](https://codecept
 # Execute only failed tests
 
 Check the [docs](https://codeception.com/extensions#RunFailed), in few words ```codecept run -g failed```
+
+# Execute oonl a specific test
+
+```codecept run tests/unit/MyTest.php:testMeNow```
