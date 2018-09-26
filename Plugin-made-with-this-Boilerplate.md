@@ -11,3 +11,6 @@
 * [Woocommerce Fiscalità Italiana](https://wordpress.org/plugins/woo-fiscalita-italiana/) by Mte90
 * [WooCommerce Taxonomy Report](https://wordpress.org/plugins/woo-taxonomy-report/) by Mte90
 * [Commons Booking](https://github.com/wielebenwir/commons-booking/) by wielebenwir
+* [LifterLMS Attach PDF](https://github.com/CodeAtCode/lifterlms-attach-pdf) by Codeat
+* [Facebook OpenGraph Refresher](https://github.com/CodeAtCode/Facebook-OpenGraph-Refresher) by Codeat
+* [Adrotate Extra Settings](https://github.com/CodeAtCode/AdRotate-Extra-Settings) by Codeat
