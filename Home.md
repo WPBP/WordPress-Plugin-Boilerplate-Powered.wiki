@@ -17,3 +17,4 @@ We chosen to add the suffix _Powered_ because there was the needs to speed up th
 * [Useful resources](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Useful-resources)
 * [Cool libraries](https://github.com/WPBP/WordPress-Plugin-Boilerplate-Powered/wiki/Cool-libraries)
 * [Plugin made with this Boilerplate](https://github.com/Mte90/WordPress-Plugin-Boilerplate-Powered/wiki/Plugin-made-with-this-Boilerplate)
+* [Codeception Quick Guide](https://github.com/WPBP/WordPress-Plugin-Boilerplate-Powered/wiki/Codeception-Quick-Guide)
