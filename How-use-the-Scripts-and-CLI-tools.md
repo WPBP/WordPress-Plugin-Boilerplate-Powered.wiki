@@ -1,7 +1,6 @@
 # https://github.com/WPBP/tools
 
 * wp-boilerplate-version.sh (check below)
-* apigen.sh script for generate a docs folder with the documentation
 
 ## wp-boilerplate-version
 
