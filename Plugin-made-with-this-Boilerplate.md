@@ -14,3 +14,5 @@
 * [LifterLMS Attach PDF](https://github.com/CodeAtCode/lifterlms-attach-pdf) by Codeat
 * [Facebook OpenGraph Refresher](https://github.com/CodeAtCode/Facebook-OpenGraph-Refresher) by Codeat
 * [Adrotate Extra Settings](https://github.com/CodeAtCode/AdRotate-Extra-Settings) by Codeat
+* [Promote MDN](https://github.com/mdn/wp-promote-mdn) by Mte90
+* [PTE-Bot](https://github.com/Mte90/PTE-Bot) by Mte90
