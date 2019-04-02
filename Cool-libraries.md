@@ -13,3 +13,4 @@
 * Transients to dedicated table https://github.com/pcfreak30/dedicated-transients
 * https://wpscholar.com/blog/wordpress-post-expiration-module/
 * how to do a loop with generator of wp_query https://gist.github.com/gmazzap/c3e29d8999ec1b722dd17b87dddac62e
+* https://github.com/inpsyde/objects-hooks-remover/
