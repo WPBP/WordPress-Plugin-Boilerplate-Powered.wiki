@@ -1,19 +1,19 @@
 # https://github.com/WPBP/tools
 
-* wp-boilerplate-version.sh (check below)
+* wp-bump-version.sh (check below)
 
-## wp-boilerplate-version
+## wp-bump-version
 
 USE:
 
 ```
-wp-boilerplate-version /path/my-new-plugin/ 1.1.1
+wp-bump-version /path/my-new-plugin/ 1.1.1
 ```
 Change the version in README.txt, plugin-slug.php and public/class-plugin-slug.php
 
 Download the script, move in /usr/local/bin and set the permission 
 ```
-wget -O /usr/local/bin/wp-boilerplate-version https://raw.githubusercontent.com/Mte90/WordPress-Plugin-Boilerplate-Powered/master/wp-boilerplate-version.sh | chmod +x /usr/local/bin/wp-boilerplate-version
+wget -O /usr/local/bin/wp-bump-version https://raw.githubusercontent.com/WPBP/tools/master/wp-bump-version.sh | chmod +x /usr/local/bin/wp-bump-version
 ```
 
 ## Localization Tools
