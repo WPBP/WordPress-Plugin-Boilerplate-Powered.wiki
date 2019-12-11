@@ -13,4 +13,5 @@
 * Transients to dedicated table: https://github.com/pcfreak30/dedicated-transients
 * WordPress Post Expiration Module: https://wpscholar.com/blog/wordpress-post-expiration-module/
 * How to do a loop with generators of wp_query:  https://gist.github.com/gmazzap/c3e29d8999ec1b722dd17b87dddac62e
-* A dead simple library to inject module suggestions into WordPress plugin search results: https://github.com/tinyhelp/tinyhelp
+* A library to inject module suggestions into WordPress plugin search results: https://github.com/tinyhelp/tinyhelp
+* WordPress Plugin example of WP_List_Table AJAX implementation: https://github.com/debba/wp-list-table-ajax-sample
