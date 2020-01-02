@@ -15,3 +15,4 @@
 * How to do a loop with generators of wp_query:  https://gist.github.com/gmazzap/c3e29d8999ec1b722dd17b87dddac62e
 * A library to inject module suggestions into WordPress plugin search results: https://github.com/tinyhelp/tinyhelp
 * WordPress Plugin example of WP_List_Table AJAX implementation: https://github.com/debba/wp-list-table-ajax-sample
+* Cavalcade, a better wp-cron: https://github.com/humanmade/Cavalcade
