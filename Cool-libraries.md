@@ -8,7 +8,6 @@
 * CPTArchives: https://github.com/inpsyde/CptArchives
 * Objects Hook remover https://github.com/inpsyde/objects-hooks-remover
 * More menu fields: https://github.com/inpsyde/more-menu-fields
-* Plugin Update Checker: https://github.com/YahnisElsts/plugin-update-checker
 * Composes all dependencies as a package: https://github.com/coenjacobs/mozart
 * Transients to dedicated table: https://github.com/pcfreak30/dedicated-transients
 * WordPress Post Expiration Module: https://wpscholar.com/blog/wordpress-post-expiration-module/
@@ -17,3 +16,4 @@
 * WordPress Plugin example of WP_List_Table AJAX implementation: https://github.com/debba/wp-list-table-ajax-sample
 * Cavalcade, a better wp-cron: https://github.com/humanmade/Cavalcade
 * Action scheduler: https://github.com/woocommerce/action-scheduler
+* WP_Lock: https://github.com/soulseekah/wp-lock
