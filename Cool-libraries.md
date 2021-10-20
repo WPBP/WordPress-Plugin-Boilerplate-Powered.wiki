@@ -16,4 +16,5 @@
 * WordPress Plugin example of WP_List_Table AJAX implementation: https://github.com/debba/wp-list-table-ajax-sample
 * Cavalcade, a better wp-cron: https://github.com/humanmade/Cavalcade
 * Action scheduler: https://github.com/woocommerce/action-scheduler
+* Fluent management of scripts and styles: https://github.com/markjaquith/encute
 * WP_Lock: https://github.com/soulseekah/wp-lock
