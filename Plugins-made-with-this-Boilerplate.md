@@ -16,3 +16,5 @@
 * [Adrotate Extra Settings](https://github.com/CodeAtCode/AdRotate-Extra-Settings) by Codeat
 * [Promote MDN](https://github.com/mdn/wp-promote-mdn) by Mte90
 * [PTE-Bot](https://github.com/Mte90/PTE-Bot) by Mte90
+* [WP Meteor](https://wp-meteor.com/)
+* [Leaspress](https://github.com/ecruhling/leasepress)
