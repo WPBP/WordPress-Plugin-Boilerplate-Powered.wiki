@@ -1,1 +1,1 @@
-* [Enefti - NFT Marketplace Core](https://codecanyon.net/item/enefti-nft-marketplace-core/37972199)
+* [Enefti - NFT Marketplace Core](https://codecanyon.net/item/enefti-nft-marketplace-core/37972199) by [https://modeltheme.com/](Modeltheme)
