@@ -17,4 +17,4 @@
 * [PTE-Bot](https://github.com/Mte90/PTE-Bot) by Mte90
 * [WP Meteor](https://wp-meteor.com/)
 * [Leaspress](https://github.com/ecruhling/leasepress)
-* [Enefti - NFT Marketplace Core](https://codecanyon.net/item/enefti-nft-marketplace-core/37972199) by [https://modeltheme.com/](Modeltheme)
+* [Enefti - NFT Marketplace Core](https://codecanyon.net/item/enefti-nft-marketplace-core/37972199) by [Modeltheme](https://modeltheme.com/)
